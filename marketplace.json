@@ -1,0 +1,64 @@
+{
+  "name": "brain-roofing",
+  "version": "1.0.0",
+  "description": "AI brain pack for roofing contractors. Storm lead intake, estimate booking, insurance claim guidance, objection handling, follow-up sequences, contracts, review requests, and job recaps — all tuned for residential roofing operations.",
+  "author": {
+    "name": "AgentBrains",
+    "email": "partnerships@radiuslead.com",
+    "github": "agentbrains"
+  },
+  "repository": "https://github.com/agentbrains/brain-roofing",
+  "category": "vertical",
+  "keywords": ["roofing", "contractor", "storm damage", "insurance claim", "hail", "residential", "sales", "appointment booking"],
+  "install": "/plugin marketplace add agentbrains/brain-roofing",
+  "skills": [
+    {
+      "name": "storm-lead-intake",
+      "path": "skills/storm-lead-intake",
+      "version": "1.0.0",
+      "description": "Qualify and score inbound roofing leads from storm damage inquiries. Outputs a full intake record with HOT/WARM/NURTURE score and recommended next action."
+    },
+    {
+      "name": "estimate-appointment-booker",
+      "path": "skills/estimate-appointment-booker",
+      "version": "1.0.0",
+      "description": "Book, confirm, and manage roof estimate appointments. Generates SMS/email confirmations, reminders, reschedule messages, and no-show follow-ups."
+    },
+    {
+      "name": "insurance-claim-assistant",
+      "path": "skills/insurance-claim-assistant",
+      "version": "1.0.0",
+      "description": "Guide homeowners through the insurance claims process. Includes pre-adjuster coaching, scope review checklist, supplement identification, and denial response scripts."
+    },
+    {
+      "name": "objection-handler",
+      "path": "skills/objection-handler",
+      "version": "1.0.0",
+      "description": "Generate responses to common roofing sales objections — price, competitors, waiting, patching, uncertainty. Root cause + script + follow-up move for each."
+    },
+    {
+      "name": "follow-up-sequence",
+      "path": "skills/follow-up-sequence",
+      "version": "1.0.0",
+      "description": "Multi-touch follow-up sequences for post-inspection, post-estimate, cold re-engagement, and storm trigger scenarios."
+    },
+    {
+      "name": "contract-drafter",
+      "path": "skills/contract-drafter",
+      "version": "1.0.0",
+      "description": "Generate complete roofing contracts for insurance jobs, cash pay, and financed projects. Includes scope of work, payment terms, warranty, T&Cs, and change order format."
+    },
+    {
+      "name": "review-requester",
+      "path": "skills/review-requester",
+      "version": "1.0.0",
+      "description": "Post-job review and referral request sequences. Day 1 SMS, Day 3 email, Day 7 referral ask, Day 30 check-in, neighborhood door knock script, and review response templates."
+    },
+    {
+      "name": "job-recap-writer",
+      "path": "skills/job-recap-writer",
+      "version": "1.0.0",
+      "description": "Generate job completion records, weekly production reports, and certificates of completion for insurance submission."
+    }
+  ]
+}
